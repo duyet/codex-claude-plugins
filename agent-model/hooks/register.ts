@@ -6,6 +6,9 @@ const shortModel = (id: string) =>
     .replace(/^.*claude-/, '')
     .replace(/\[.*\]/, '')
     .replace(/-\d{8}$/, '')
+    .replace(/^(\d+)(?:-(\d+))?-([a-z]+)$/, (_, major, minor, name) =>
+      minor ? `${name}-${major}-${minor}` : `${name}-${major}`,
+    )
     .replace(/-(\d+)-(\d+)$/, ' $1.$2')
     .replace(/-(\d+)$/, ' $1')
 

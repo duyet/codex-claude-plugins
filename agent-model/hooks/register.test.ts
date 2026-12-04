@@ -9,6 +9,7 @@ const props = {
 for (const [model, label] of [
   ['claude-haiku-5-5', 'haiku 5.5 · 100K tokens · Check docs'],
   ['claude-haiku-4-5-20251001', 'haiku 4.5 · 100K tokens · Check docs'],
+  ['claude-3-5-sonnet-20241022', 'sonnet 3.5 · 100K tokens · Check docs'],
   [undefined, 'Check docs'],
 ] as const) {
   test(`row label for ${model}`, async ($, on) => {
