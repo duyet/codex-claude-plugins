@@ -39,8 +39,8 @@
     {
       "name": "statusline",
       "displayName": "Statusline",
-      "description": "Configurable status bar showing context usage, API rate limits, git branch, and active tools",
-      "version": "2.0.0",
+      "description": "Configurable status bar showing context usage, API rate limits, git branch, active tools, and subagent models",
+      "version": "2.1.0",
       "category": "UI"
     },
     {
@@ -154,13 +154,6 @@
       "description": "Dispatch the Command Code CLI (`cmd`) as headless sub-agents across isolated git worktrees.",
       "version": "1.1.0",
       "category": "Development"
-    },
-    {
-      "name": "agent-model",
-      "displayName": "Agent Model",
-      "description": "Claude Code mod that shows each subagent's model and token count on its agent list row.",
-      "version": "0.1.0",
-      "category": "UI"
     }
   ]
 }

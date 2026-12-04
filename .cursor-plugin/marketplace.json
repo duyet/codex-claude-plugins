@@ -30,7 +30,7 @@
     {
       "name": "statusline",
       "source": "statusline",
-      "description": "Configurable status bar showing context usage, API rate limits, git branch, and active tools"
+      "description": "Configurable status bar showing context usage, API rate limits, git branch, active tools, and subagent models"
     },
     {
       "name": "orchestration",
@@ -111,11 +111,6 @@
       "name": "command-code",
       "source": "command-code",
       "description": "Dispatch the Command Code CLI (`cmd`) as headless sub-agents across isolated git worktrees."
-    },
-    {
-      "name": "agent-model",
-      "source": "agent-model",
-      "description": "Claude Code mod that shows each subagent's model and token count on its agent list row."
     }
   ]
 }

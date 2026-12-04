@@ -20,7 +20,7 @@ for (const [model, label] of [
       return h(Text, {}, 'row') as never
     })
     const ui = await $.ui.mount({
-      plugin: 'agent-model', component: 'AgentRow', requestId: 'a', surface: 'terminal',
+      plugin: 'statusline', component: 'AgentRow', requestId: 'a', surface: 'terminal',
       props: { ...props, model },
     })
     expect(seen).toBe(label)

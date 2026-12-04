@@ -341,22 +341,6 @@
         "logo": "./command-code/assets/logo.svg",
         "composerIcon": "./command-code/assets/logo.svg"
       }
-    },
-    {
-      "name": "agent-model",
-      "source": {
-        "source": "local",
-        "path": "./agent-model"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "UI",
-      "interface": {
-        "logo": "./agent-model/assets/logo.svg",
-        "composerIcon": "./agent-model/assets/logo.svg"
-      }
     }
   ]
 }
