@@ -362,6 +362,23 @@
         "name": "duyet",
         "url": "https://github.com/duyet"
       }
+    },
+    {
+      "name": "agent-model",
+      "description": "Claude Code mod that shows each subagent's model and token count on its agent list row.",
+      "category": "UI",
+      "source": {
+        "type": "local",
+        "path": "./agent-model"
+      },
+      "homepage": "https://github.com/duyet/codex-claude-plugins",
+      "keywords": ["agent-model"],
+      "logo": "assets/logo.svg",
+      "version": "0.1.0",
+      "author": {
+        "name": "duyet",
+        "url": "https://github.com/duyet"
+      }
     }
   ]
 }

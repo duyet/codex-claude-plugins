@@ -154,6 +154,13 @@
       "description": "Dispatch the Command Code CLI (`cmd`) as headless sub-agents across isolated git worktrees.",
       "version": "1.1.0",
       "category": "Development"
+    },
+    {
+      "name": "agent-model",
+      "displayName": "Agent Model",
+      "description": "Claude Code mod that shows each subagent's model and token count on its agent list row.",
+      "version": "0.1.0",
+      "category": "UI"
     }
   ]
 }

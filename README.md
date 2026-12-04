@@ -57,6 +57,7 @@ npx skills add duyet/codex-claude-plugins
 | [kb](./kb/)                                 | Productivity | Knowledge base maintenance skills. Initialize a shared-brain kb, then consolidate, dedupe, prune, refresh, and forget notes in a markdown KB.                                                                                                         |
 | [okf](./okf/)                               | Productivity | Open Knowledge Format (OKF) tooling. Author, initialize, validate, render, and refactor knowledge into vendor-neutral OKF v0.1 bundles: markdown files with YAML frontmatter.                                                                         |
 | [command-code](./command-code/)             | Development  | Dispatch the Command Code CLI (`cmd`) as headless sub-agents across isolated git worktrees.                                                                                                                                                           |
+| [agent-model](./agent-model/)               | UI           | Claude Code mod that shows each subagent's model and token count on its agent list row.                                                                                                                                                               |
 
 <!-- plugins:end -->
 

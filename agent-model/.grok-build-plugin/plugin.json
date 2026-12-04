@@ -1,0 +1,20 @@
+{
+  "name": "agent-model",
+  "version": "0.1.0",
+  "description": "Claude Code mod that shows each subagent's model and token count on its agent list row.",
+  "author": {
+    "name": "duyet",
+    "url": "https://github.com/duyet"
+  },
+  "license": "MIT",
+  "logo": "./assets/logo.svg",
+  "interface": {
+    "displayName": "Agent Model",
+    "shortDescription": "Claude Code mod that shows each subagent's model and token count on its agent list row.",
+    "developerName": "duyet",
+    "category": "UI",
+    "capabilities": ["Hook"],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg"
+  }
+}

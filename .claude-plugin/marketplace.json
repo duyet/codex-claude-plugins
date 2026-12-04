@@ -176,6 +176,14 @@
       "version": "1.1.0",
       "category": "Development",
       "logo": "./command-code/assets/logo.svg"
+    },
+    {
+      "name": "agent-model",
+      "source": "./agent-model",
+      "description": "Claude Code mod that shows each subagent's model and token count on its agent list row.",
+      "version": "0.1.0",
+      "category": "UI",
+      "logo": "./agent-model/assets/logo.svg"
     }
   ]
 }
