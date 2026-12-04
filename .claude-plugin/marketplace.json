@@ -44,8 +44,8 @@
     {
       "name": "statusline",
       "source": "./statusline",
-      "description": "Configurable status bar showing context usage, API rate limits, git branch, and active tools",
-      "version": "2.0.0",
+      "description": "Configurable status bar showing context usage, API rate limits, git branch, active tools, and subagent models",
+      "version": "2.1.0",
       "category": "UI",
       "logo": "./statusline/assets/logo.svg"
     },

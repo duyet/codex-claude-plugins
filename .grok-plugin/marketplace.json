@@ -76,7 +76,7 @@
     },
     {
       "name": "statusline",
-      "description": "Configurable status bar showing context usage, API rate limits, git branch, and active tools",
+      "description": "Configurable status bar showing context usage, API rate limits, git branch, active tools, and subagent models",
       "category": "UI",
       "source": {
         "type": "local",
@@ -85,7 +85,7 @@
       "homepage": "https://github.com/duyet/codex-claude-plugins",
       "keywords": ["statusline"],
       "logo": "assets/logo.svg",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "author": {
         "name": "duyet",
         "url": "https://github.com/duyet"

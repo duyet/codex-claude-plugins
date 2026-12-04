@@ -30,7 +30,7 @@
     {
       "name": "statusline",
       "source": "statusline",
-      "description": "Configurable status bar showing context usage, API rate limits, git branch, and active tools"
+      "description": "Configurable status bar showing context usage, API rate limits, git branch, active tools, and subagent models"
     },
     {
       "name": "orchestration",
